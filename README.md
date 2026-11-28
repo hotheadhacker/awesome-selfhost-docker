@@ -318,6 +318,7 @@
 | [Infisical](https://github.com/Infisical/infisical) | Secrets management platform for teams and infrastructure |
 | [Kanidm](https://github.com/kanidm/kanidm) | Modern identity management platform written in Rust |
 | [Keycloak](https://github.com/keycloak/keycloak) | Identity and access management |
+| [Krawl](https://github.com/BlessedRebuS/Krawl) | Web honeypot and anti-crawler with fake login pages and canary tokens |
 | [LLDAP](https://github.com/lldap/lldap) | Lightweight LDAP server for user management |
 | [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) | Open-source web application firewall |
 | [OneCLI](https://github.com/onecli/onecli) | Credential vault for AI agents — Rust HTTP gateway injects API keys transparently so agents never handle raw secrets |
