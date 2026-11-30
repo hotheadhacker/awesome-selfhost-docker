@@ -539,6 +539,7 @@
 | [Karakeep](https://github.com/karakeep-app/karakeep) | Bookmark-everything app with AI-based tagging and full-text search |
 | [Kiwix](https://github.com/kiwix/kiwix-tools) | Serve Wikipedia and other content offline |
 | [linkding](https://github.com/sissbruecker/linkding) | Minimal, fast bookmark manager |
+| [LinkBreeze](https://github.com/OmniRise/LinkBreeze) | Self-hosted link-in-bio page, a Linktree alternative with analytics and custom themes |
 | [LinkStack](https://github.com/LinkStackOrg/LinkStack) | Link-in-bio page, a Linktree alternative |
 | [Linkwarden](https://github.com/linkwarden/linkwarden) | Collaborative bookmark manager that preserves web pages |
 | [Mealie](https://github.com/mealie-recipes/mealie) | Recipe manager and meal planner |
