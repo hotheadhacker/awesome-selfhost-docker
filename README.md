@@ -524,6 +524,7 @@
 |---------|-------------|
 | [LanCache](https://github.com/lancachenet/monolithic) | LAN party game download cache for Steam, Epic, Battle.net and more |
 | [Minecraft Server](https://github.com/itzg/docker-minecraft-server) | Docker image for Minecraft Java servers with mod and plugin support |
+| [Patzer](https://github.com/SikamikanikoBG/patzer) | Self-hosted Chess.com alternative: game review, play vs Stockfish or a friend, AI coach on your own Ollama/vLLM |
 | [Pelican Panel](https://github.com/pelican/panel) | Game server control panel, the modern successor to Pterodactyl |
 | [Pterodactyl](https://github.com/pterodactyl/panel) | Game server management panel running each server in Docker |
 | [RomM](https://github.com/rommapp/romm) | ROM manager with metadata, artwork and an in-browser emulator |
