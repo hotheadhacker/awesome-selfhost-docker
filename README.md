@@ -512,6 +512,7 @@
 
 | Project | Description |
 |---------|-------------|
+| [Cachecool](https://github.com/mahyarrezghi/cachecool) | Self-hosted website builder for small-business sites, starting from finished HTML templates |
 | [Ghost](https://github.com/TryGhost/Ghost) | Professional publishing platform for blogs, newsletters and memberships |
 | [Grav](https://github.com/getgrav/grav) | Fast, flat-file CMS |
 | [Joomla](https://github.com/joomla/joomla-cms) | Popular content management system for websites |
