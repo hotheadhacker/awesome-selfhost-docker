@@ -92,6 +92,7 @@
 | [Concourse](https://github.com/concourse/concourse) | Container-based continuous integration |
 | [Coolify](https://github.com/coollabsio/coolify) | Self-hostable Heroku/Netlify/Vercel alternative |
 | [Docker Registry](https://github.com/distribution/distribution) | Toolkit and server to store and distribute container images |
+| [Docker Hub Container Registry MCP](https://github.com/theluckystrike/docker-hub-container-registry-mcp) | Zero-key MCP server for inspecting Docker Hub repositories, image tags, and container architectures |
 | [Dockge](https://github.com/louislam/dockge) | Reactive manager for docker compose stacks |
 | [Dokploy](https://github.com/Dokploy/dokploy) | Deployment platform for apps and databases, a Heroku alternative |
 | [Flagsmith](https://github.com/Flagsmith/flagsmith) | Feature flag and remote config service |
