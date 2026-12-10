@@ -118,6 +118,7 @@
 | [Peon](https://github.com/Peon-sh/Peon) | Open-source self-hostable Docker PaaS. Deploy Git apps, Compose stacks, databases, and static sites |
 | [pgAdmin](https://github.com/pgadmin-org/pgadmin4) | Administration and development platform for PostgreSQL |
 | [Portainer](https://github.com/portainer/portainer) | Lightweight management UI for Docker |
+| [ProPR](https://github.com/integry/propr) | Self-hosted coding-agent orchestration for GitHub issues and pull requests with Docker and Git worktree isolation |
 | [Redmine](https://github.com/redmine/redmine) | Project management web application |
 | [Sentry](https://github.com/getsentry/self-hosted) | Error tracking and performance monitoring |
 | [SonarQube](https://github.com/SonarSource/docker-sonarqube) | Continuous inspection of code quality |
