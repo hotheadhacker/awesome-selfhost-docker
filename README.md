@@ -315,6 +315,7 @@
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Vulnerability management and DevSecOps platform |
 | [Fail2ban](https://github.com/fail2ban/fail2ban) | Intrusion prevention software framework |
 | [Graylog](https://github.com/Graylog2/graylog2-server) | Log management platform |
+| [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) | Self-hosted governance, risk and compliance platform for ISO 27001, NIS2 and SOC 2 (partial) |
 | [Infisical](https://github.com/Infisical/infisical) | Secrets management platform for teams and infrastructure |
 | [Kanidm](https://github.com/kanidm/kanidm) | Modern identity management platform written in Rust |
 | [Keycloak](https://github.com/keycloak/keycloak) | Identity and access management |
