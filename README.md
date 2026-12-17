@@ -139,6 +139,7 @@
 | [Khoj](https://github.com/khoj-ai/khoj) | AI second brain that answers from your documents and the web |
 | [Langflow](https://github.com/langflow-ai/langflow) | Visual builder for AI agents and workflows |
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | ChatGPT-style interface for many AI providers with agents, MCP and multi-user support |
+| [AI Panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted AI API gateway (OpenAI/Anthropic/DeepSeek compatible) with upstream key pooling, hold-then-settle prepaid billing, per-user quotas and admin console (Go + React, MIT) |
 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Machine translation API that runs fully offline |
 | [LocalAI](https://github.com/mudler/LocalAI) | Drop-in OpenAI API replacement for running LLMs, image and audio models on your own hardware |
 | [Ollama](https://github.com/ollama/ollama) | Run Llama, Qwen, Gemma, DeepSeek and other open models locally with a simple API |
