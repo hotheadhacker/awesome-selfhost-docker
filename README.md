@@ -502,6 +502,7 @@
 | Project | Description |
 |---------|-------------|
 | [Actual Budget](https://github.com/actualbudget/actual) | Local-first personal finance and envelope budgeting app |
+| [EdgeDepth Terminal](https://github.com/edgedepthhq/edgedepth-terminal) | Browser-based crypto order-flow charts, depth heatmaps and local market replay |
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) | Personal finances manager |
 | [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | Wealth management software to track stocks, ETFs and crypto |
 | [I Hate Money](https://github.com/spiral-project/ihatemoney) | Simple shared-budget manager to split expenses with friends |
