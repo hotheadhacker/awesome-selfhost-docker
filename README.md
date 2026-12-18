@@ -544,6 +544,7 @@
 | [Mealie](https://github.com/mealie-recipes/mealie) | Recipe manager and meal planner |
 | [Papermerge](https://github.com/papermerge/papermerge-core) | Document management system |
 | [PrivateBin](https://github.com/PrivateBin/PrivateBin) | Minimalist, zero-knowledge encrypted pastebin |
+| [QRdx](https://github.com/qrdxinc/qrdx) | Self-hosted QR code platform with a Docker Compose setup: styled static codes, dynamic codes with scan analytics, and hosted pages |
 | [Quackback](https://github.com/QuackbackIO/quackback) | Open source feedback platform with voting boards, roadmaps, and changelogs |
 | [SearXNG](https://github.com/searxng/searxng) | Privacy-respecting metasearch engine |
 | [Shiori](https://github.com/go-shiori/shiori) | Simple bookmark manager |
