@@ -505,6 +505,7 @@
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) | Personal finances manager |
 | [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | Wealth management software to track stocks, ETFs and crypto |
 | [I Hate Money](https://github.com/spiral-project/ihatemoney) | Simple shared-budget manager to split expenses with friends |
+| [Jupiter USDC Price Alerts](https://github.com/Nicxx2/jupiter-usdc-price-alerts) | Self-hosted Solana dashboard for tracking Jupiter swap quotes, price impact and RSI with ntfy alerts |
 | [Sure](https://github.com/we-promise/sure) | Personal finance and wealth management app, a community fork of Maybe |
 | [Wallos](https://github.com/ellite/Wallos) | Personal subscription tracker to manage recurring expenses |
 
