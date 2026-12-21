@@ -351,6 +351,7 @@
 | [OpenVPN](https://github.com/kylemanna/docker-openvpn) | Open-source VPN solution |
 | [Pangolin](https://github.com/fosrl/pangolin) | Tunneled reverse proxy with identity and access control, a Cloudflare Tunnel alternative |
 | [Pi-hole](https://github.com/pi-hole/docker-pi-hole) | Network-wide ad blocking |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | Collects and checks HTTP/SOCKS proxies against your own sites and serves the working ones on one rotating local HTTP/SOCKS5 port, with a REST API |
 | [Speedtest](https://github.com/librespeed/speedtest) | Self-hosted speed test |
 | [Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer) | Authoritative and recursive DNS server with ad blocking and a web console |
 | [Traefik](https://github.com/traefik/traefik) | Cloud-native reverse proxy and load balancer with automatic Docker discovery |
