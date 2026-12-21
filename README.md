@@ -211,6 +211,7 @@
 | [Radarr](https://github.com/Radarr/Radarr) | Movie collection manager |
 | [Recyclarr](https://github.com/recyclarr/recyclarr) | Sync TRaSH Guides quality settings to Sonarr and Radarr |
 | [SABnzbd](https://github.com/sabnzbd/sabnzbd) | Binary newsreader for automated Usenet downloads |
+| [Seasonarr](https://github.com/taylorcjensen/seasonarr) | Schedule seasonal downloads and off-season file removal using Radarr and Sonarr tags |
 | [Seerr](https://github.com/seerr-team/seerr) | Media request management for Jellyfin, Plex and Emby |
 | [Shairport Sync](https://github.com/mikebrady/shairport-sync) | AirPlay and AirPlay 2 audio receiver |
 | [SickChill](https://github.com/SickChill/SickChill) | Automatic Video Library Manager for TV Shows |
