@@ -542,6 +542,7 @@
 | [LinkStack](https://github.com/LinkStackOrg/LinkStack) | Link-in-bio page, a Linktree alternative |
 | [Linkwarden](https://github.com/linkwarden/linkwarden) | Collaborative bookmark manager that preserves web pages |
 | [Mealie](https://github.com/mealie-recipes/mealie) | Recipe manager and meal planner |
+| [OrbitClass](https://github.com/yingyangzhang459003-maker/orbitclass) | Self-hosted 16:9 classroom TV OS for tutoring centers and after-school study halls |
 | [Papermerge](https://github.com/papermerge/papermerge-core) | Document management system |
 | [PrivateBin](https://github.com/PrivateBin/PrivateBin) | Minimalist, zero-knowledge encrypted pastebin |
 | [Quackback](https://github.com/QuackbackIO/quackback) | Open source feedback platform with voting boards, roadmaps, and changelogs |
