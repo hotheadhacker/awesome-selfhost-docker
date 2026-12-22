@@ -551,6 +551,7 @@
 | [Snipe-IT](https://github.com/grokability/snipe-it) | IT asset and license management |
 | [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | Recipe manager |
 | [TeslaMate](https://github.com/teslamate-org/teslamate) | Data logger for your Tesla |
+| [Thingport](https://github.com/Thingport/Thingport) | Library for 3D print models that imports from MakerWorld, Printables, Thingiverse and other sites and keeps its own copies |
 | [Traccar](https://github.com/traccar/traccar) | GPS tracking system for 2000+ device models |
 | [wger](https://github.com/wger-project/wger) | Fitness and workout manager |
 
