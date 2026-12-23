@@ -47,6 +47,7 @@
 | [Docmost](https://github.com/docmost/docmost) | Collaborative wiki and documentation software |
 | [Documenso](https://github.com/documenso/documenso) | Document signing platform, a DocuSign alternative |
 | [DocuSeal](https://github.com/docusealco/docuseal) | Create, fill and sign digital documents |
+| [DooTask](https://github.com/kuaifan/dootask) | Self-hosted team workspace with Kanban, Gantt, encrypted chat, collaborative docs, mind maps, and permission-isolated AI employees |
 | [draw.io](https://github.com/jgraph/drawio) | Diagramming and whiteboarding application |
 | [ERPNext](https://github.com/frappe/erpnext) | Free and open-source ERP for businesses |
 | [Etherpad](https://github.com/ether/etherpad) | Real-time collaborative document editing |
