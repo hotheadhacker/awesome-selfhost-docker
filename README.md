@@ -371,6 +371,7 @@
 | [Cortex](https://github.com/cortexproject/cortex) | Horizontally scalable, highly available, multi-tenant, long term storage for Prometheus |
 | [Diun](https://github.com/crazy-max/diun) | Docker Image Update Notifier |
 | [Dozzle](https://github.com/amir20/dozzle) | Realtime log viewer for docker containers |
+| [Drydock](https://github.com/CodesWhat/drydock) | Container image update monitor with a web dashboard, notifications and rollback |
 | [Gatus](https://github.com/TwiN/gatus) | Health dashboard and uptime monitor configured in YAML |
 | [Glances](https://github.com/nicolargo/glances) | Cross-platform monitoring tool |
 | [Grafana](https://github.com/grafana/grafana) | Analytics and monitoring solution |
