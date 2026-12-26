@@ -445,6 +445,7 @@
 | Project | Description |
 |---------|-------------|
 | [Backrest](https://github.com/garethgeorge/backrest) | Web UI and orchestrator for restic backups |
+| [BackupGrid](https://github.com/Maffiay/backupgrid) | Single-container self-hosted backup audit monitor (Node.js 24 + SQLite) with built-in SMTP report parsing for Veeam, Proxmox, Synology, TrueNAS, Restic, Borg, and `pg_dump` plus silent size-drop detection |
 | [borgmatic](https://github.com/borgmatic-collective/borgmatic) | Simple, configuration-driven backups with Borg |
 | [docker-volume-backup](https://github.com/offen/docker-volume-backup) | Back up Docker volumes to local or cloud storage on a schedule |
 | [Duplicati](https://github.com/duplicati/duplicati) | Encrypted, incremental backups to cloud storage and remote servers |
