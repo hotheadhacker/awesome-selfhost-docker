@@ -385,6 +385,7 @@
 | [Nagios](https://github.com/NagiosEnterprises/nagioscore) | IT infrastructure monitoring |
 | [Netdata](https://github.com/netdata/netdata) | Real-time performance monitoring |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability platform for logs, metrics and traces |
+| [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) | Forward Docker container starts, exits, restarts and health changes to Telegram |
 | [Prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database |
 | [Scrutiny](https://github.com/AnalogJ/scrutiny) | Hard drive S.M.A.R.T. monitoring with a web dashboard |
 | [SigNoz](https://github.com/SigNoz/signoz) | OpenTelemetry-native observability with logs, traces and metrics |
