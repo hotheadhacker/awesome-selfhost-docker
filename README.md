@@ -355,6 +355,7 @@
 | [Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer) | Authoritative and recursive DNS server with ad blocking and a web console |
 | [Traefik](https://github.com/traefik/traefik) | Cloud-native reverse proxy and load balancer with automatic Docker discovery |
 | [wg-easy](https://github.com/wg-easy/wg-easy) | The easiest way to run WireGuard VPN with a web-based admin UI |
+| [wgrest](https://github.com/suquant/wgrest) | WireGuard server with a web UI and a REST API, no database needed |
 | [WireGuard](https://github.com/linuxserver/docker-wireguard) | Fast and modern VPN solution |
 | [Zoraxy](https://github.com/tobychui/zoraxy) | General-purpose HTTP reverse proxy and forwarding tool with a web UI |
 
