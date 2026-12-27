@@ -258,6 +258,7 @@
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Customer support platform with live chat, email and social inboxes |
 | [Diaspora](https://github.com/diaspora/diaspora) | Distributed social networking service |
 | [Discourse](https://github.com/discourse/discourse_docker) | Open-source discussion platform |
+| [DM Trigger](https://github.com/arcticloud/dmtrigger) | ManyChat alternative: code word auto-replies in Instagram, Telegram, Messenger and WhatsApp, with a flow builder and inbox |
 | [ejabberd](https://github.com/processone/ejabberd) | Robust, scalable XMPP, MQTT and SIP server |
 | [Element](https://github.com/element-hq/element-web) | A glossy Matrix collaboration client |
 | [Friendica](https://github.com/friendica/friendica) | Decentralized social network |
