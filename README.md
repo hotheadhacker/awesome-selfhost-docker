@@ -227,6 +227,7 @@
 
 | Project | Description |
 |---------|-------------|
+| [BharatBox](https://github.com/itspsr/bharatbox) | Free, AGPL-3.0 self-hosted Google Photos/Drive alternative for family photo and file backups on a spare laptop (beta, AI-assisted development) |
 | [Ente](https://github.com/ente/ente) | End-to-end encrypted photo storage and authenticator |
 | [Immich](https://github.com/immich-app/immich) | High-performance photo and video backup, a Google Photos alternative |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | Photo management with face recognition and AI-powered search |
