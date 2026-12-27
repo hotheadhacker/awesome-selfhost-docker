@@ -142,6 +142,7 @@
 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Machine translation API that runs fully offline |
 | [LocalAI](https://github.com/mudler/LocalAI) | Drop-in OpenAI API replacement for running LLMs, image and audio models on your own hardware |
 | [Ollama](https://github.com/ollama/ollama) | Run Llama, Qwen, Gemma, DeepSeek and other open models locally with a simple API |
+| [open-profound](https://github.com/emirflux/open-profound) | Self-hosted GEO & agent-readiness monitor (Docker Compose, zero-dep Node 18+) tracking AI mentions and HTTP signals |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine built on deep document understanding |
 | [Vane (formerly Perplexica)](https://github.com/ItzCrazyKns/Vane) | AI-powered answer engine, an open-source alternative to Perplexity |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput inference and serving engine for LLMs |
