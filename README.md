@@ -120,6 +120,7 @@
 | [Portainer](https://github.com/portainer/portainer) | Lightweight management UI for Docker |
 | [Redmine](https://github.com/redmine/redmine) | Project management web application |
 | [Sentry](https://github.com/getsentry/self-hosted) | Error tracking and performance monitoring |
+| [Shipkeep](https://github.com/shipkeepdev/shipkeep) | Self-hosted dashboard for deploying Docker apps and managing databases on your own servers |
 | [SonarQube](https://github.com/SonarSource/docker-sonarqube) | Continuous inspection of code quality |
 | [Sourcegraph](https://github.com/sourcegraph/deploy-sourcegraph-docker) | Code search and navigation tool |
 | [Taiga](https://github.com/taigaio/taiga-back) | Project management platform |
