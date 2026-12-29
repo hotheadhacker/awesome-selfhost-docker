@@ -254,6 +254,7 @@
 
 | Project | Description |
 |---------|-------------|
+| [Alook](https://github.com/alookai/alook) | Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (Docker self-hostable) |
 | [Apprise API](https://github.com/caronc/apprise-api) | Send notifications to 100+ services through a single API |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Customer support platform with live chat, email and social inboxes |
 | [Diaspora](https://github.com/diaspora/diaspora) | Distributed social networking service |
