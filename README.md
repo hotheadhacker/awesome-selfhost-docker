@@ -382,6 +382,7 @@
 | [KubeStellar Console](https://github.com/kubestellar/console) | Multi-cluster Kubernetes dashboard with real-time observability |
 | [LibreNMS](https://github.com/librenms/librenms) | Network monitoring system |
 | [Loki](https://github.com/grafana/loki) | Horizontally scalable log aggregation system |
+| [Mothlight](https://github.com/k1yr5/mothlight) | Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resources and SQLite files |
 | [Nagios](https://github.com/NagiosEnterprises/nagioscore) | IT infrastructure monitoring |
 | [Netdata](https://github.com/netdata/netdata) | Real-time performance monitoring |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability platform for logs, metrics and traces |
