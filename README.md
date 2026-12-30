@@ -183,6 +183,7 @@
 | [Ampache](https://github.com/ampache/ampache) | Web-based audio/video streaming application |
 | [AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) | Local sonic analysis that generates smart playlists for Jellyfin, Navidrome, Emby, Plex and LMS |
 | [Bazarr](https://github.com/morpheus65535/bazarr) | Subtitle manager companion for Sonarr and Radarr |
+| [Bazarr+](https://github.com/LavX/bazarr) | Self-hosted subtitle search, sync, transcription and translation with optional Arr or standalone media sources |
 | [Beets](https://github.com/beetbox/beets) | Music library manager and MusicBrainz tagger |
 | [Cobalt](https://github.com/imputnet/cobalt) | Quick Media Downloader |
 | [Emby](https://github.com/MediaBrowser/Emby) | Media server for personal streaming |
