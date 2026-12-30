@@ -487,7 +487,7 @@
 | [Lightdash](https://github.com/lightdash/lightdash) | BI tool for dbt projects |
 | [Matomo](https://github.com/matomo-org/matomo) | Web analytics platform |
 | [Metabase](https://github.com/metabase/metabase) | Business intelligence and analytics |
-| [MijaScope](https://github.com/XJOC/mijhar) | Dashboards and SQL questions for MySQL, MariaDB, PostgreSQL and SQLite |
+| [MijaScope](https://github.com/XJOC/mijhar) | Dashboards your whole team can read, light enough for a 1 GB server |
 | [OpenPanel](https://github.com/Openpanel-dev/openpanel) | Web and product analytics, a Mixpanel alternative |
 | [OpenReplay](https://github.com/openreplay/openreplay) | Session replay and product analytics |
 | [Plausible](https://github.com/plausible/analytics) | Lightweight and privacy-friendly web analytics |
