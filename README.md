@@ -111,6 +111,7 @@
 | [JupyterHub](https://github.com/jupyterhub/jupyterhub) | Multi-user server for Jupyter notebooks |
 | [Komodo](https://github.com/moghtech/komodo) | Build and deploy software across many servers |
 | [Laradock](https://github.com/laradock/laradock) | Full PHP development environment based on Docker (Nginx, PHP, MySQL, Redis and more) |
+| [Levelrail](https://github.com/glincker/levelrail) | Lightweight self-hosted PaaS with git push deploys, managed databases, free HTTPS, previews and rollbacks |
 | [LibreDB Studio](https://github.com/libredb/libredb-studio) | Web-based SQL IDE for PostgreSQL, MySQL, MongoDB, Redis and more, with AI query assistance |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | Lightning-fast search engine API |
 | [OneDev](https://github.com/theonedev/onedev) | Git server with CI/CD, kanban and code search |
