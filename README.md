@@ -220,6 +220,7 @@
 | [Tautulli](https://github.com/Tautulli/Tautulli) | Monitoring and statistics for Plex Media Server |
 | [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) | Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics. Docker-native with multi-arch support. |
 | [Tube Archivist](https://github.com/tubearchivist/tubearchivist) | Archive and index your favourite YouTube channels |
+| [Undertone](https://github.com/Divi19/Undertone) | Single-container, CPU-only vibe search, multi-mood daily mixes and 2D music map for Navidrome and Jellyfin |
 | [Unmanic](https://github.com/Unmanic/unmanic) | Library optimiser that automatically transcodes your media files |
 | [Wizarr](https://github.com/wizarrrr/wizarr) | User invitation and onboarding for Jellyfin, Plex and Emby |
 
