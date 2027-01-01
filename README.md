@@ -502,6 +502,7 @@
 | Project | Description |
 |---------|-------------|
 | [Actual Budget](https://github.com/actualbudget/actual) | Local-first personal finance and envelope budgeting app |
+| [Bitcoin 2050](https://github.com/bitcoin-2050/node) | Bitcoin full node with a wallet, under 10 GB of disk once synced |
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) | Personal finances manager |
 | [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | Wealth management software to track stocks, ETFs and crypto |
 | [I Hate Money](https://github.com/spiral-project/ihatemoney) | Simple shared-budget manager to split expenses with friends |
