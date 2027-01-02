@@ -141,6 +141,7 @@
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | ChatGPT-style interface for many AI providers with agents, MCP and multi-user support |
 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Machine translation API that runs fully offline |
 | [LocalAI](https://github.com/mudler/LocalAI) | Drop-in OpenAI API replacement for running LLMs, image and audio models on your own hardware |
+| [Manifest](https://github.com/mnfst/manifest) | LLM gateway with one OpenAI-compatible endpoint for API keys, subscriptions and local models, with routing, fallbacks and cost tracking |
 | [Ollama](https://github.com/ollama/ollama) | Run Llama, Qwen, Gemma, DeepSeek and other open models locally with a simple API |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine built on deep document understanding |
 | [Vane (formerly Perplexica)](https://github.com/ItzCrazyKns/Vane) | AI-powered answer engine, an open-source alternative to Perplexity |
